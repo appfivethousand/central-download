@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Central by Feempipo — Download</title>
+  <link rel="icon" type="image/jpeg" href="/icon.jpg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/icon.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #111827;
+      background: #FFFFFF;
+      overflow-x: hidden;
+    }
+    .brand-purple { background-color: #5454E8; }
+    .text-brand-purple { color: #5454E8; }
+    .phone-shell {
+      box-shadow:
+        0 32px 64px -16px rgba(17, 24, 39, 0.34),
+        0 0 0 9px #111827,
+        0 0 0 11px #374151;
+    }
+    .balance-card {
+      background: linear-gradient(135deg, #6C42FF 0%, #7C3AED 55%, #5B46F5 100%);
+      transform: perspective(700px) rotateX(4deg);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-white">
+
+  <!-- ========================================================= -->
+  <!-- HERO: EXACT SPLIT-SCREEN MATCH OF SAMPLE UI               -->
+  <!-- ========================================================= -->
+  <div class="relative w-full min-h-[760px] lg:min-h-[820px] overflow-hidden flex flex-col">
+
+    <!-- Right Purple Column (30.5% width on desktop, exact seam match) -->
+    <div class="hidden lg:block absolute top-0 right-0 bottom-0 w-[30.5%] brand-purple z-0">
+      <!-- Inner lighter purple translucent panel flush to seam, rounded top-right -->
+      <div class="absolute top-[13.5%] left-0 bottom-0 w-[69%] bg-white/[0.13] rounded-tr-[28px]"></div>
+    </div>
+
+    <!-- Top Navigation Bar -->
+    <header class="relative z-20 w-full max-w-[1280px] mx-auto px-6 sm:px-10 lg:px-16 h-24 flex items-center justify-between">
+      <!-- Left: Brand + Nav Links -->
+      <div class="flex items-center gap-10 lg:gap-12">
+        <a href="#top" class="flex items-center gap-2.5 shrink-0">
+          <!-- Speech-badge logo mark matching sample -->
+          <div class="w-8 h-8 rounded-lg border-2 border-[#5454E8] flex items-center justify-center text-[#5454E8] bg-white">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+          </div>
+          <span class="text-[20px] font-bold tracking-tight text-[#111827]">Central</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-8 text-[14px] font-medium text-[#4B5563]">
+          <a href="#top" class="hover:text-[#5454E8] transition">Home</a>
+          <a href="#install-guide" class="hover:text-[#5454E8] transition">About us</a>
+          <a href="#ios-guide" class="inline-flex items-center gap-1 hover:text-[#5454E8] transition">
+            <span>iOS Guide</span>
+            <svg class="w-3.5 h-3.5 text-gray-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </a>
+          <a href="#android-guide" class="inline-flex items-center gap-1 hover:text-[#5454E8] transition">
+            <span>Android APK</span>
+            <svg class="w-3.5 h-3.5 text-gray-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Right: Login & Sign up pills (sit inside the purple column on desktop) -->
+      <div class="flex items-center gap-3.5 lg:pr-6">
+        <a href="https://central-sand-mu.vercel.app" class="px-6 py-2.5 rounded-full text-[13px] font-semibold border border-[#5454E8] lg:border-white/75 text-[#5454E8] lg:text-white hover:bg-[#5454E8]/5 lg:hover:bg-white/15 transition">
+          Login
+        </a>
+        <a href="https://central-sand-mu.vercel.app" class="px-6 py-2.5 rounded-full text-[13px] font-semibold bg-[#5454E8] lg:bg-white text-white lg:text-[#5454E8] shadow-sm hover:opacity-95 transition">
+          Sign up
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Hero Grid -->
+    <section id="top" class="relative z-10 flex-1 w-full max-w-[1280px] mx-auto px-6 sm:px-10 lg:px-16 pt-6 pb-16 lg:pt-12 lg:pb-12 grid grid-cols-1 lg:grid-cols-12 items-center gap-12">
+
+      <!-- LEFT COLUMN (60% visual weight) -->
+      <div class="lg:col-span-7 space-y-6">
+        <div class="relative inline-block">
+          <h1 class="text-[40px] sm:text-[50px] lg:text-[56px] font-extrabold tracking-[-0.025em] leading-[1.13] text-[#111827]">
+            Unlock your crew's<br />
+            workflow with <span class="text-[#5454E8]">One<br />Download</span>
+          </h1>
+
+          <!-- Exact Hand-Drawn Looping Purple Arrow -->
+          <svg class="hidden sm:block absolute left-[290px] sm:left-[350px] lg:left-[385px] bottom-[8px] w-[125px] h-[72px] text-[#5454E8]" viewBox="0 0 130 75" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M122 10 C 102 36, 74 44, 62 28 C 54 17, 68 8, 76 19 C 83 29, 70 52, 46 58 C 28 62, 16 56, 8 48" />
+            <path d="M18 45 L 7 47 L 12 58" />
+          </svg>
+        </div>
+
+        <p class="text-[15px] sm:text-[16px] text-[#6B7280] leading-[1.65] max-w-[460px]">
+          You can now easily manage YawaSkits production. Track costumes, props, set design, Look Bible continuity, and script quizzes daily...
+        </p>
+
+        <!-- "How it works" Lavender Pill -->
+        <div class="pt-1">
+          <a href="#install-guide" class="inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-[#EEF0FF] hover:bg-[#E2E5FF] text-[#5454E8] text-[13px] font-semibold transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 4l14 8-14 8V4z" />
+            </svg>
+            <span>How it work</span>
+          </a>
+        </div>
+
+        <!-- Store-Style Download Badges (iOS Safari + Android APK) -->
+        <div class="pt-6 flex flex-wrap items-center gap-4">
+          <!-- iOS Safari Badge -->
+          <button type="button" onclick="openInstallModal('ios')" class="inline-flex items-center gap-3 bg-[#000000] hover:bg-[#1F2937] text-white px-5 py-2.5 rounded-[10px] border border-white/15 shadow-md transition active:scale-[0.98] min-w-[186px]">
+            <svg class="w-7 h-7 fill-current shrink-0" viewBox="0 0 24 24">
+              <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94 1-3.07-.96.04-2.13.64-2.82 1.45-.61.7-.15 1.85-1.01 2.96 1.07.08 2.16-.54 2.83-1.34z"/>
+            </svg>
+            <div class="text-left leading-tight">
+              <span class="block text-[10px] text-gray-300 font-medium">Install via Safari</span>
+              <span class="block text-[17px] font-semibold tracking-tight">iPhone / iOS</span>
+            </div>
+          </button>
+
+          <!-- Android Direct APK Badge -->
+          <a href="/Central.apk" download="Central-Feempipo.apk" onclick="openInstallModal('android')" class="inline-flex items-center gap-3 bg-[#000000] hover:bg-[#1F2937] text-white px-5 py-2.5 rounded-[10px] border border-white/15 shadow-md transition active:scale-[0.98] min-w-[196px]">
+            <svg class="w-7 h-7 shrink-0" viewBox="0 0 24 24" fill="none">
+              <path d="M4 3.5L14.5 12L4 20.5V3.5Z" fill="#34A853"/>
+              <path d="M14.5 12L18 8.8L6.5 2.5L14.5 12Z" fill="#4285F4"/>
+              <path d="M14.5 12L18 15.2L6.5 21.5L14.5 12Z" fill="#EA4335"/>
+              <path d="M18 8.8L21 10.5C21.8 11 21.8 13 21 13.5L18 15.2L14.5 12L18 8.8Z" fill="#FBBC05"/>
+            </svg>
+            <div class="text-left leading-tight">
+              <span class="block text-[9px] uppercase tracking-wider text-gray-300 font-medium">Direct Download</span>
+              <span class="block text-[17px] font-semibold tracking-tight">Android APK</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN: Phone Straddling the White / Purple Seam -->
+      <div class="lg:col-span-5 flex justify-center lg:justify-start relative lg:-ml-6">
+        <!-- Mobile-only purple backdrop -->
+        <div class="lg:hidden absolute inset-x-2 top-8 bottom-0 brand-purple rounded-[32px] -z-10"></div>
+
+        <!-- Realistic iPhone Mockup -->
+        <div class="phone-shell w-[268px] sm:w-[282px] bg-white rounded-[40px] overflow-hidden relative select-none">
+          <!-- Top Dynamic Notch -->
+          <div class="w-28 h-5 bg-[#111827] rounded-b-2xl mx-auto"></div>
+
+          <!-- App Screen Contents (Matching Sample UI Structure) -->
+          <div class="px-4 pt-3 pb-3 space-y-3.5">
+            <!-- Greeting Header -->
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2.5">
+                <img src="/icon.jpg" alt="Central" class="w-8 h-8 rounded-full object-cover border border-gray-200" />
+                <div>
+                  <p class="text-[11px] font-bold text-[#111827] leading-tight">Welcome Back 👋</p>
+                  <p class="text-[9px] text-gray-400">YawaSkits Crew</p>
+                </div>
+              </div>
+              <div class="w-7 h-7 rounded-full border border-gray-200 flex items-center justify-center text-gray-400">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+            </div>
+
+            <!-- Hero Purple Readiness Card -->
+            <div class="balance-card rounded-2xl px-4 py-5 text-center text-white shadow-lg">
+              <p class="text-[10px] text-indigo-100/90 font-medium">Episode Readiness</p>
+              <p class="text-[24px] font-extrabold tracking-tight mt-0.5">96.4% Ready</p>
+              <p class="text-[9px] text-indigo-100/80 mt-0.5">All 3 departments synced live</p>
+            </div>
+
+            <!-- Departments Row (matching "Send money" avatars) -->
+            <div>
+              <p class="text-[11px] font-bold text-[#111827] mb-2">Departments</p>
+              <div class="grid grid-cols-5 gap-1.5 text-center">
+                <div>
+                  <div class="w-9 h-9 mx-auto rounded-full bg-emerald-100 text-emerald-700 font-bold text-[11px] flex items-center justify-center">C</div>
+                  <p class="text-[8px] text-gray-500 mt-1 leading-tight">Costume</p>
+                </div>
+                <div>
+                  <div class="w-9 h-9 mx-auto rounded-full bg-sky-100 text-sky-700 font-bold text-[11px] flex items-center justify-center">P</div>
+                  <p class="text-[8px] text-gray-500 mt-1 leading-tight">Props</p>
+                </div>
+                <div>
+                  <div class="w-9 h-9 mx-auto rounded-full bg-amber-100 text-amber-700 font-bold text-[11px] flex items-center justify-center">S</div>
+                  <p class="text-[8px] text-gray-500 mt-1 leading-tight">Set</p>
+                </div>
+                <div>
+                  <div class="w-9 h-9 mx-auto rounded-full bg-indigo-100 text-[#5454E8] font-bold text-[11px] flex items-center justify-center">A</div>
+                  <p class="text-[8px] text-gray-500 mt-1 leading-tight">Admin</p>
+                </div>
+                <div>
+                  <div class="w-9 h-9 mx-auto rounded-full bg-[#EEF0FF] text-[#5454E8] font-bold text-[14px] flex items-center justify-center">+</div>
+                  <p class="text-[8px] text-gray-500 mt-1 leading-tight">Add</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Scene Breakdown List (matching "Last Transactions") -->
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between">
+                <p class="text-[11px] font-bold text-[#111827]">Scene Breakdown</p>
+                <span class="text-[9px] font-semibold text-[#5454E8]">View all</span>
+              </div>
+
+              <div class="flex items-center justify-between py-1">
+                <div class="flex items-center gap-2.5">
+                  <div class="w-7 h-7 rounded-full bg-indigo-50 text-[#5454E8] flex items-center justify-center text-[10px] font-extrabold">K</div>
+                  <div>
+                    <p class="text-[10px] font-bold text-[#111827]">Kali — Corporate set</p>
+                    <p class="text-[8px] text-gray-400">Scene 1 • Costume Dept</p>
+                  </div>
+                </div>
+                <span class="px-2 py-0.5 rounded-full bg-[#EEF0FF] text-[#5454E8] text-[9px] font-bold">Ready</span>
+              </div>
+
+              <div class="flex items-center justify-between py-1">
+                <div class="flex items-center gap-2.5">
+                  <div class="w-7 h-7 rounded-full bg-rose-50 text-rose-600 flex items-center justify-center text-[10px] font-extrabold">B</div>
+                  <div>
+                    <p class="text-[10px] font-bold text-[#111827]">Boma's unique cloths</p>
+                    <p class="text-[8px] text-gray-400">Scene 3 • Look Bible</p>
+                  </div>
+                </div>
+                <span class="px-2 py-0.5 rounded-full bg-[#EEF0FF] text-[#5454E8] text-[9px] font-bold">Ready</span>
+              </div>
+
+              <div class="flex items-center justify-between py-1">
+                <div class="flex items-center gap-2.5">
+                  <div class="w-7 h-7 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center text-[10px] font-extrabold">S</div>
+                  <div>
+                    <p class="text-[10px] font-bold text-[#111827]">Solution's default cloths</p>
+                    <p class="text-[8px] text-gray-400">Scene 5 • Look Bible</p>
+                  </div>
+                </div>
+                <span class="px-2 py-0.5 rounded-full bg-[#EEF0FF] text-[#5454E8] text-[9px] font-bold">Ready</span>
+              </div>
+            </div>
+
+            <!-- Mini Bottom Navigation Bar with Center Floating Purple Button -->
+            <div class="pt-2.5 mt-1 border-t border-gray-100 flex items-center justify-around text-[8px] font-semibold text-gray-400 relative">
+              <span class="text-[#5454E8]">Home</span>
+              <span>Items</span>
+              <span class="-mt-5 w-9 h-9 rounded-full bg-[#5454E8] text-white shadow-md flex items-center justify-center">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+              </span>
+              <span>Bible</span>
+              <span>Quiz</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- INSTALLATION INSTRUCTIONS (iOS SAFARI & ANDROID APK)      -->
+  <!-- ========================================================= -->
+  <section id="install-guide" class="bg-[#F9FAFB] border-t border-gray-200 py-16 px-6 sm:px-10">
+    <div class="max-w-5xl mx-auto space-y-10">
+      <div class="text-center max-w-xl mx-auto space-y-2">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-[#5454E8]">Feempipo Crew Setup</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#111827]">Install Central on Your Phone</h2>
+        <p class="text-sm text-[#6B7280]">Choose your phone type below. Updates roll out automatically once installed.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- iOS Safari Card -->
+        <div id="ios-guide" class="bg-white rounded-3xl p-7 border border-gray-200 shadow-sm flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="px-3.5 py-1 rounded-full bg-black text-white text-xs font-bold">iPhone / iOS</span>
+              <span class="text-xs font-semibold text-gray-400">Safari Browser</span>
+            </div>
+            <h3 class="text-lg font-extrabold text-[#111827]">Add Central to Home Screen</h3>
+            <ol class="space-y-3 text-sm text-[#4B5563] list-decimal pl-5">
+              <li>Tap <strong>Open Central in Safari</strong> below (if you opened this link inside WhatsApp, tap the Safari compass icon first).</li>
+              <li>Tap the <strong>Share</strong> icon (square with upward arrow) at the bottom of Safari.</li>
+              <li>Scroll down and tap <strong>Add to Home Screen</strong>.</li>
+              <li>Tap <strong>Add</strong> in the top-right corner. The <strong>Central</strong> app icon will appear on your home screen.</li>
+            </ol>
+          </div>
+          <a href="https://central-sand-mu.vercel.app" class="w-full text-center py-3.5 rounded-full bg-black hover:bg-gray-800 text-white text-xs font-bold transition shadow-sm">
+            Open Central in Safari →
+          </a>
+        </div>
+
+        <!-- Android APK Card -->
+        <div id="android-guide" class="bg-white rounded-3xl p-7 border border-gray-200 shadow-sm flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="px-3.5 py-1 rounded-full bg-[#5454E8] text-white text-xs font-bold">Android</span>
+              <span class="text-xs font-semibold text-gray-400">Direct APK</span>
+            </div>
+            <h3 class="text-lg font-extrabold text-[#111827]">Download &amp; Install APK</h3>
+            <ol class="space-y-3 text-sm text-[#4B5563] list-decimal pl-5">
+              <li>Tap <strong>Download Android APK</strong> below to save <strong>Central-Feempipo.apk</strong>.</li>
+              <li>Open the downloaded file from your notification bar or your phone's <strong>Downloads / Files</strong> app.</li>
+              <li>If prompted, tap <strong>Settings → Allow from this source</strong>, then press Back.</li>
+              <li>Tap <strong>Install</strong> and open <strong>Central</strong> from your home screen.</li>
+            </ol>
+          </div>
+          <a href="/Central.apk" download="Central-Feempipo.apk" class="w-full text-center py-3.5 rounded-full bg-[#5454E8] hover:bg-[#4338CA] text-white text-xs font-bold transition shadow-sm">
+            Download Android APK ↓
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-gray-200 py-6 px-6 text-center text-xs text-gray-400">
+    Central by Feempipo • YawaSkits Production Hub
+  </footer>
+
+  <!-- Quick Install Modal (Triggered when tapping Hero Badges) -->
+  <div id="install-modal" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-center justify-center p-4" onclick="if(event.target===this) closeInstallModal()">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-5">
+      <div class="flex items-center justify-between">
+        <h3 id="modal-title" class="text-base font-extrabold text-[#111827]">Install Central</h3>
+        <button type="button" onclick="closeInstallModal()" class="w-8 h-8 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-500 font-bold text-sm">✕</button>
+      </div>
+      <ol id="modal-steps" class="space-y-2.5 text-sm text-[#4B5563] list-decimal pl-5"></ol>
+      <div id="modal-cta-wrap"></div>
+    </div>
+  </div>
+
+  <script>
+    function openInstallModal(platform) {
+      const modal = document.getElementById('install-modal');
+      const title = document.getElementById('modal-title');
+      const steps = document.getElementById('modal-steps');
+      const cta = document.getElementById('modal-cta-wrap');
+
+      if (platform === 'ios') {
+        title.textContent = 'Install Central on iPhone (Safari)';
+        steps.innerHTML = `
+          <li>Tap <strong>Open Central in Safari</strong> below.</li>
+          <li>Tap the <strong>Share</strong> icon (square with arrow pointing up) at the bottom of Safari.</li>
+          <li>Scroll down and tap <strong>Add to Home Screen</strong>.</li>
+          <li>Tap <strong>Add</strong> in the top-right corner to finish.</li>
+        `;
+        cta.innerHTML = `<a href="https://central-sand-mu.vercel.app" class="block w-full text-center py-3.5 rounded-full bg-black text-white text-xs font-bold">Open Central in Safari →</a>`;
+      } else {
+        title.textContent = 'Downloading Central APK...';
+        steps.innerHTML = `
+          <li>Wait for <strong>Central-Feempipo.apk</strong> to finish downloading.</li>
+          <li>Tap the file in your notification bar or <strong>Downloads</strong> folder.</li>
+          <li>If Android asks, tap <strong>Settings → Allow from this source</strong>, then go back.</li>
+          <li>Tap <strong>Install</strong> to add Central to your phone.</li>
+        `;
+        cta.innerHTML = `<a href="/Central.apk" download="Central-Feempipo.apk" class="block w-full text-center py-3.5 rounded-full bg-[#5454E8] text-white text-xs font-bold">Download Again If Needed ↓</a>`;
+      }
+
+      modal.classList.remove('hidden');
+    }
+
+    function closeInstallModal() {
+      document.getElementById('install-modal').classList.add('hidden');
+    }
+  </script>
+</body>
+</html>
